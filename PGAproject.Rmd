@@ -1,6 +1,5 @@
 ---
 title: "PGA Tour Project"
-author: "Jeremy Patak"
 date: '2022-06-08'
 output: 
   html_document:
